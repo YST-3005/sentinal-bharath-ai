@@ -1,0 +1,19 @@
+# Sentinel Bharat AI — Python 3.11 ML & Geospatial Backend Dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.3
+numpy==1.26.4
+scipy==1.14.1
+Pillow==11.0.0
+torch==2.5.1
+torchvision==0.20.1
+rasterio==1.4.3
+opencv-python-headless==4.10.0.84
+scikit-image==0.24.0
+geopandas==1.0.1
+shapely==2.0.6
+google-cloud-storage==2.18.2
+py7zr==0.22.0
+httpx==0.28.1
+pytest==8.3.4
